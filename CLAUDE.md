@@ -148,3 +148,13 @@ the before/after preview: "I like all of the changes in all of the quizzes".
   were caught.
 
 Run it after any colour or layout change.
+
+## The accreditation pass (14 December 2026)
+
+The owner said yes to the program footer on every site (13 December 2026), which covers the footer this file had waiting. Every page
+was measured as it opens (desk and phone), after every press, with every control reached by Tab and hovered, in both themes and on a
+device set to dark, and for footers, covers, overlap, width and outside fetches. Before: 0 of 68 runs under the floor as the page opened, and nothing after presses, on focus and hover, in either theme or on a dark device: what it lacked was a footer.
+- **The program footer**, its own navy band with the program's full wording, after the app (`<div class="wrap" id="app">`), at the end of the page; the dashboard's own "Educational use only" disclaimer stays.
+- Every check here names the browser where the November rebuild put it (`/opt/pw-browsers/chromium`; `CHROME` still comes first).
+- **`bash verify/all.sh`** runs the program's tools (see CySA-Sims' and Network-Sims' CLAUDE.md for how each works and was
+  calibrated) and then this bank's own checks (objectives, scorecard, retake, contrast). Each own check has its plants (`--plant`, above).

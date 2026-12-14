@@ -26,7 +26,7 @@ const srv = http.createServer((q, r) => { const f = path.join(dir, decodeURIComp
   fs.readFile(f, (e, b) => { r.writeHead(e ? 404 : 200, { 'content-type': TYPES[path.extname(f)] || 'text/plain' }); r.end(e ? '' : b); }); }).listen(0);
 const U = `http://127.0.0.1:${srv.address().port}`;
 const pw = await import('/opt/node22/lib/node_modules/playwright/index.mjs'); const { chromium } = pw.default || pw;
-const browser = await chromium.launch({ executablePath: '/opt/pw-browsers/chromium-1194/chrome-linux/chrome', args: ['--headless=new', '--no-sandbox'] });
+const browser = await chromium.launch({ executablePath: '/opt/pw-browsers/chromium', args: ['--headless=new', '--no-sandbox'] });
 const THEMES = ((process.argv.find(a => a.startsWith('--theme=')) || '').slice(8) || 'dark,light').split(',');
 let page, THEME;
 const wrongTheme = [];

@@ -331,10 +331,17 @@ html.easier button.qtile,html.easier button.seg{letter-spacing:0;word-spacing:0}
 :root[data-theme="dark"] dialog.confirm{background:#0b1220;color:var(--text);border-color:#cbd5e1}
 :root[data-theme="dark"] dialog.confirm::backdrop{background:rgba(2,6,23,.8)}
 </style>
+<style id="cwp-footer-style">
+/* the Cyber Warrior Program footer: its own navy band (white lettering 15:1) so it reads the same on light and dark pages */
+#cwp-footer{box-sizing:border-box;display:block;width:100%;flex:0 0 auto;grid-column:1/-1;align-self:stretch;margin:24px 0 0;padding:14px 16px;background:#0b1f3a;border-top:3px solid #5b4bb7;color:#f1f5f9;font:14px/1.55 Arial,"Segoe UI",sans-serif;text-align:center;letter-spacing:normal;word-spacing:normal;text-transform:none;position:relative;z-index:1}
+#cwp-footer p{margin:0 auto;max-width:760px;padding:0;color:#f1f5f9;font:inherit;text-align:center;letter-spacing:normal;text-transform:none}
+@media print{#cwp-footer{background:#fff;color:#111;border-top-color:#111}#cwp-footer p{color:#111}}
+</style>
 </head>
 <body>
 <div class="topline"><button type="button" class="ghost" id="themeBtn">Dark mode</button><button type="button" class="ghost" id="easierBtn" aria-pressed="false">Easier reading: off</button></div>
 <div class="wrap" id="app"></div>
+<footer id="cwp-footer"><p>Cyber Warrior Program &mdash; built by an instructor, for students, to make certification study more interactive. For educational purposes only. Not affiliated with, endorsed by, or sponsored by CompTIA&reg;. All trademarks belong to their respective owners.</p></footer>
 <dialog id="confirmDlg" class="confirm" aria-labelledby="confirmTitle" aria-describedby="confirmBody">
   <h2 id="confirmTitle"></h2>
   <p id="confirmBody"></p>

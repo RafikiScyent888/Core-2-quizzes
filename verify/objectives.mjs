@@ -20,7 +20,7 @@ import { fileURLToPath } from 'node:url';
 
 const HERE = path.dirname(fileURLToPath(import.meta.url));
 const PW = process.env.PW || '/opt/node22/lib/node_modules/playwright/index.mjs';
-const CHROME = process.env.CHROME || '/opt/pw-browsers/chromium-1194/chrome-linux/chrome';
+const CHROME = process.env.CHROME || '/opt/pw-browsers/chromium';
 const MIN = 20;
 
 // ---- the doc: domains in order, each with its topics in order ----
